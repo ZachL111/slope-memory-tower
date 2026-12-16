@@ -1,0 +1,33 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SlopeMemoryGeometry.lean
+'SlopeMemoryGeometry.premarked_surplus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.marked_surplus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.linear_slope_memory_surplus_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.premarked_case1_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.marked_case1_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.carry_minus_one_z_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.linear_slope_case1_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.square_defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.premarked_case2_surplus_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.marked_case2_strict_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.linear_slope_case2_strict_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.heterogeneous_case2_H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.memory_safety_case2_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.b0_tightened_parent_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.marked_memory_affine_endpoint_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlopeMemoryGeometry.all_31_tiers_memory_and_geometry' does not depend on any axioms
+'SlopeMemoryGeometry.marked_memory_all_33_parents' does not depend on any axioms
+'SlopeMemoryGeometry.selector_nowrap_and_chord_geometry' does not depend on any axioms
+
+ExactLogBounds.lean
+'ExactLogBounds.oddLcm24_divisible' does not depend on any axioms
+'ExactLogBounds.enclosures_well_formed' does not depend on any axioms
+'ExactLogBounds.cnat_monotone_transfer' depends on axioms: [propext]
+'ExactLogBounds.c4c_monotone_transfer' depends on axioms: [propext]
+'ExactLogBounds.certify_C4c_bounds' does not depend on any axioms
+'ExactLogBounds.certify_Cnat_bounds' does not depend on any axioms
+'ExactLogBounds.sharpness_12_dec_bounds' does not depend on any axioms
+'ExactLogBounds.beats_prior_records_and_continuum_ceiling' does not depend on any axioms
+
+All selected deductions checked.
